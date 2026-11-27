@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Times New Roman", Times, serif;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+}
+.logo {
+  color: white;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.main {
+  background-image: url("../images/background.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  padding: 0.4rem;
+}
+.navlinks {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.navlinks a {
+  font-size: 16px;
+  text-decoration: none;
+  color: white;
+}
+.navlinks a:hover {
+  color: #c47e21;
+}
+.navbutton {
+  text-decoration: none;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: 1px solid #c47e21;
+}
+.navbutton:hover {
+  color: #c47e21;
+}
+section {
+  color: white;
+}
+h1 {
+  font-size: 5rem;
+}
+
+.small {
+  color: #d9c499;
+  font-size: 14px;
+  margin-top: 40px;
+}
+.section {
+  display: flex;
+  flex-direction: column;
+  margin-left: 3rem;
+  gap: 20px;
+}
+.btn-1,
+.btn-2 {
+  text-decoration: none;
+  color: black;
+  padding: 12px 22px;
+}
+.italic {
+  font-style: oblique;
+  color: #c47e21;
+}
+.section-1 {
+  background-color: #fbf8f1;
+}
+.img {
+  width: 80%;
+  height: 100%;
+}
+.section-1 {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr;
+  color: black;
+
+  padding: 9rem 0;
+  gap: 15px;
+}
+.section-1 h2 {
+  font-size: 43px;
+}
+.section-1 > div > ol {
+  font-size: 15px;
+  color: #c47e21;
+}
+.smalll {
+  font-size: 14px;
+  color: #c47e21;
+}
+.story {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.story > ol > li {
+  list-style-type: decimal-leading-zero;
+}
+.table {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.place {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.place a {
+  color: black;
+  cursor: pointer;
+}
+.section-2 {
+  color: black;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-left: 70px;
+}
+figure > img {
+  width: 60%;
+  height: 65%;
+}
+.centre {
+  background-color: #e8e2d7;
+  padding-top: 5rem;
+}
+.section-2 h2 {
+  font-size: 43px;
+}
+.left {
+  background-image: url("../images/cafe.jpg ");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
+.space {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100vh;
+  padding: -2.5rem;
+}
+.the-space {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #3c3027;
+}
+.space h2 {
+  font-size: 43px;
+  margin-top: 5rem;
+  margin-bottom: 5rem;
+  line-height: 1.5;
+}
+.font {
+  margin-left: 40px;
+  margin-right: 40px;
+}
+.reviews {
+  background-color: black;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.quote > blockquote {
+  background-color: #3c3027;
+  height: 200px;
+  width: 250px;
+  font-weight: bold;
+  line-height: 1.5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 1rem;
+}
+.reviews > .center h2 {
+  font-size: 43px;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+  line-height: 1.5;
+}
+.center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.quote {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.move {
+  height: 450px;
+  width: 75%;
+}
+.float {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.find-us {
+  background-color: #e8e2d7;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100%;
+  padding: 3.5rem;
+  color: black;
+}
+.find-us > div h2 {
+  font-size: 43px;
+}
+.align {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  line-height: 1.5;
+}
+.align .span {
+  font-size: small;
+  margin-top: 2rem;
+}
+footer {
+  background-color: #211d19;
+  color: gainsboro;
+  padding: 2.5rem;
+  text-align: center;
+  line-height: 2;
+}
